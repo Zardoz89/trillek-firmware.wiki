@@ -1,4 +1,4 @@
 # Basic Simple Firmware for Trillek computer
 
-* [[Boot up sequence|bootup-seq]]
-* [[Machine code monitor|machine-code-mon]]
+* [[Boot up sequence|bootup-sequence]]
+* [[Machine code monitor|machine-code-monitor]]
